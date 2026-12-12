@@ -43,10 +43,6 @@ Live player scouting overlay for Broken Arrow.
 
 ## Screenshots
 
-**Live match:** everyone in your lobby, cheater warnings at the top <sub>(sample data)</sub>
-
-<img src="assets/live.jpg" alt="Live match page" width="100%">
-
 **Game review:** the winner, MVP and SVP, decks and each player's score
 
 <img src="assets/game.jpg" alt="Game review page" width="100%">
