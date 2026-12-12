@@ -65,4 +65,11 @@ BA Scout only reads the game's log file and public match data. It never touches 
 ## Updates
 From 3.30.0 on, BA Scout shows new versions bottom left (yellow = minor, red = major) and updates itself when you click.
 
+## Planned Features
+- Further breakdown in match history
+  + Time line tool to review units spawned and kills at cretin time stamp of match.
+  + Per phase unit usage
+  + Per player/team deep analysts 
+
+
 Open source (GPL-3.0): code at https://github.com/TNT331/ba-scout.
