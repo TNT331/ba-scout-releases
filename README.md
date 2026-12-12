@@ -10,4 +10,4 @@ Live player scouting overlay for Broken Arrow.
 ## Updates
 From 3.30.0 on, BA Scout shows new versions bottom left (yellow = minor, red = major) and updates itself when you click.
 
-Copyright (c) 2026 TNT331. All rights reserved. Help: TNT331 on Discord.
+Open source (GPL-3.0): code at https://github.com/TNT331/ba-scout. Copyright (C) 2026 TNT331. Help: TNT331 on Discord.
