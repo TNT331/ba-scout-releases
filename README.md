@@ -1,6 +1,14 @@
-# BA Scout downloads
+<p align="center"><img src="assets/banner.png" alt="BA Scout: live scouting overlay for Broken Arrow" width="100%"></p>
 
-[![Latest version](https://img.shields.io/github/v/release/TNT331/ba-scout-releases?label=latest&color=4f9cf0)](https://github.com/TNT331/ba-scout-releases/releases/latest)
+<p align="center">
+  <a href="https://github.com/TNT331/ba-scout-releases/releases/latest"><img src="https://img.shields.io/github/v/release/TNT331/ba-scout-releases?label=latest&color=4f9cf0" alt="Latest version"></a>
+  <img src="https://img.shields.io/badge/Windows-portable-1e2229" alt="Windows, portable">
+  <img src="https://img.shields.io/badge/English%20%7C%20%E6%97%A5%E6%9C%AC%E8%AA%9E-1e2229" alt="English and Japanese">
+</p>
+
+<p align="center"><b><a href="https://github.com/TNT331/ba-scout-releases/releases/latest">⬇ Download the latest version</a></b></p>
+
+# <img src="assets/logo.png" width="34" align="top" alt=""> BA Scout
 
 Live player scouting overlay for Broken Arrow.
 
@@ -32,6 +40,25 @@ Live player scouting overlay for Broken Arrow.
 - English and Japanese
 - Diagnostics file to send when something goes wrong
 - Portable: no installer, nothing written outside its folder
+
+## Screenshots
+<sub>Sample data.</sub>
+
+**Live match:** everyone in your lobby, cheater warnings at the top
+
+<img src="assets/live.jpg" alt="Live match page" width="100%">
+
+**Game review:** the winner, MVP and SVP, decks and each player's score
+
+<img src="assets/game.jpg" alt="Game review page" width="100%">
+
+**Player profile:** stats, recent games, maps and the units they use
+
+<img src="assets/player.jpg" alt="Player profile" width="100%">
+
+**In-game overlay**
+
+<img src="assets/overlay.jpg" alt="In-game overlay" width="70%">
 
 BA Scout only reads the game's log file and public match data. It never touches the game's memory or network traffic.
 
