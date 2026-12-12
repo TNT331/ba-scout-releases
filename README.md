@@ -16,7 +16,7 @@ Live player scouting overlay for Broken Arrow.
 
 ### Main features
 - **Live match scouting** – picks up your match by itself and shows every player in the lobby, allies and enemies, with ELO, skill, K/D, win rate and recent form.
-- **In-game overlay** – the same scouting on top of the game, with a hotkey to show or hide it.
+- **In-game overlay** <sub>(sample data)</sub> – the same scouting on top of the game, with a hotkey to show or hide it.
 - **Player profile lookup** – search any player and see their stats, recent games, decks and most used units.
 - **Game review** – open any recent game: winner, each player's score for that game, MVP and SVP, decks, ELO before and after.
 - **Cheater tracking** – a shared cheater list for every BA Scout user, with suspected players flagged during your matches. Report a cheater from inside the app.
@@ -42,9 +42,8 @@ Live player scouting overlay for Broken Arrow.
 - Portable: no installer, nothing written outside its folder
 
 ## Screenshots
-<sub>Sample data.</sub>
 
-**Live match:** everyone in your lobby, cheater warnings at the top
+**Live match:** everyone in your lobby, cheater warnings at the top <sub>(sample data)</sub>
 
 <img src="assets/live.jpg" alt="Live match page" width="100%">
 
@@ -55,6 +54,10 @@ Live player scouting overlay for Broken Arrow.
 **Player profile:** stats, recent games, maps and the units they use
 
 <img src="assets/player.jpg" alt="Player profile" width="100%">
+
+**ELO history and most used units**
+
+<img src="assets/elo.jpg" alt="ELO over the last 20 games and most used units" width="100%">
 
 **In-game overlay**
 
