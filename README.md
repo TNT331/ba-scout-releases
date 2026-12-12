@@ -13,7 +13,7 @@ Live player scouting overlay for Broken Arrow.
 - **Player profile lookup** – search any player and see their stats, recent games, decks and most used units.
 - **Game review** – open any recent game: winner, each player's score for that game, MVP and SVP, decks, ELO before and after.
 - **Cheater tracking** – a shared cheater list for every BA Scout user, with suspected players flagged during your matches. Report a cheater from inside the app.
-- **Your own marks** – tag players you want to remember (good teammate, cheater, troll…) and see the tag whenever you meet them again.
+- **Your own marks** – mark a player as a cheater or suspicious, add a note, and see it whenever you meet them again.
 - **Favourites** – pin players to check on them quickly.
 - **Main and smurf accounts** – BA Scout notices when you play on another Steam account and asks whether it's your main or a smurf. Switch between your accounts from the sidebar.
 - **Automatic updates** – new versions show up bottom left and install with one click.
@@ -27,7 +27,7 @@ Live player scouting overlay for Broken Arrow.
 - "Played with before" – players you've met in earlier matches
 - "You" tag on games you played in too
 - Current ELO next to the ELO from any past game
-- Player colours you can change, matching the game
+- Player colours you can change
 - Hotkeys for the overlay and the main tabs
 - Option to open BA Scout together with Broken Arrow
 - English and Japanese
