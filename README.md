@@ -1,6 +1,5 @@
 # BA Scout downloads
 
-[![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fba-scout-global.bascout.workers.dev%2Fv1%2Fbadge%2Fdownloads&logo=github)](https://github.com/TNT331/ba-scout-releases/releases)
 [![Latest version](https://img.shields.io/github/v/release/TNT331/ba-scout-releases?label=latest&color=4f9cf0)](https://github.com/TNT331/ba-scout-releases/releases/latest)
 
 Live player scouting overlay for Broken Arrow.
