@@ -66,11 +66,21 @@ BA Scout only reads the game's log file and public match data. It never touches 
 ## Updates
 From 3.30.0 on, BA Scout shows new versions bottom left (yellow = minor, red = major) and updates itself when you click.
 
-## Planned Features
-- Further breakdown in match history
-  + Time line tool to review units spawned and kills at cretin time stamp of match.
-  + Per phase unit usage
-  + Per player/team deep analysts 
+## Planned features
 
+### Deeper match history
+- Timeline slider: drag to any minute of a match and see each player's units deployed, alive and lost at that moment
+- Unit usage per phase: the match split into three 15-minute phases (shorter matches show the phases they reached)
+- In-depth player and team analysis: damage per unit, how long units survive, usage by unit category, and each player compared with their team and the lobby
+- Replay ID with a copy button on every game, to find anyone's game in the in-game Match History
+
+### Replay and observer UI rework
+- Replay overlay in the style of StarCraft 2's observer UI, shown while you watch a replay in the game
+- Follows the replay's clock: pause, speed up and skip are picked up automatically
+- Units panel: one row per player with the units they have alive, and a hotkey to cycle to units lost and damage dealt
+- Real unit icons, added over time
+- Team bars: units alive, value on the map, units lost and damage dealt
+- A solid top bar with score, zones held, clock and phase, replacing the game's own top bar during replays
+- Fits every resolution, UI scale and windowed mode
 
 Open source (GPL-3.0): code at https://github.com/TNT331/ba-scout.
