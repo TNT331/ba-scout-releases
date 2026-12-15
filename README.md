@@ -13,6 +13,39 @@
 
 Live player scouting overlay for Broken Arrow.
 
+## New in 3.33: replay overlays
+
+While you watch a downloaded replay in the game, BA Scout now puts its own observer UI on top, in the style of StarCraft 2. It follows the replay's clock by reading the screen: pauses, speed (x0.25 to x4) and skips are picked up by themselves.
+
+**Top bar:** score, replay time, phase and time left, zones and destroyed bars, and two contested bars: units on the map (left) and their value (right), Alpha against Bravo. Shows who surrendered when a game ended early.
+
+<img src="assets/replay-bar.jpg" alt="Replay top bar" width="100%">
+
+<table>
+<tr>
+<td width="55%" valign="top"><b>Kill feed:</b> who killed what, with the game's own unit icons (loadouts included), newest on top, up to 15 at once.<br><br><img src="assets/replay-killfeed.jpg" alt="Replay kill feed" width="100%"></td>
+<td width="45%" valign="top"><b>Overview (key 2):</b> units, value and kills / losses for every player, with bars to compare.<br><br><img src="assets/replay-overview.jpg" alt="Replay overview panel" width="100%"></td>
+</tr>
+</table>
+
+**Left panels, switched with number keys:** 2 Overview, 3 Units on the map, 4 Units lost, 5 Kills, each as game icons with counts, most first. 1 hides them.
+
+<img src="assets/replay-units.jpg" alt="Units on the map panel" width="100%">
+
+<table>
+<tr>
+<td width="50%" valign="top"><b>Units lost (key 4)</b><br><br><img src="assets/replay-lost.jpg" alt="Units lost panel" width="100%"></td>
+<td width="50%" valign="top"><b>Kills (key 5)</b><br><br><img src="assets/replay-kills.jpg" alt="Kills panel" width="100%"></td>
+</tr>
+</table>
+
+Also new in 3.33:
+- Per-player breakdown on the game page: units per type, categories and logistics share
+- "Game breakdown" button on the live page after a match
+- Replay ID with a copy button on every game, to find it in the in-game Match History
+- Plain blue and red player colours by default (the game's own colours if you choose them)
+- Overlays go on the screen the game is on, and only show while the game is in front
+
 ## What it does
 
 ### Main features
@@ -24,6 +57,7 @@ Live player scouting overlay for Broken Arrow.
 - **Your own marks** – mark a player as a cheater or suspicious, add a note, and see it whenever you meet them again.
 - **Favourites** – pin players to check on them quickly.
 - **Main and smurf accounts** – BA Scout notices when you play on another Steam account and asks whether it's your main or a smurf. Switch between your accounts from the sidebar.
+- **Replay overlays** – a StarCraft 2-style observer UI over replays: top bar with contested units and value bars, kill feed with real unit icons, and player panels on number keys.
 - **Automatic updates** – new versions show up bottom left and install with one click.
 
 ### Smaller things
@@ -72,15 +106,9 @@ From 3.30.0 on, BA Scout shows new versions bottom left (yellow = minor, red = m
 - Timeline slider: drag to any minute of a match and see each player's units deployed, alive and lost at that moment
 - Unit usage per phase: the match split into three 15-minute phases (shorter matches show the phases they reached)
 - In-depth player and team analysis: damage per unit, how long units survive, usage by unit category, and each player compared with their team and the lobby
-- Replay ID with a copy button on every game, to find anyone's game in the in-game Match History
 
-### Replay and observer UI rework
-- Replay overlay in the style of StarCraft 2's observer UI, shown while you watch a replay in the game
-- Follows the replay's clock: pause, speed up and skip are picked up automatically
-- Units panel: one row per player with the units they have alive, and a hotkey to cycle to units lost and damage dealt
-- Real unit icons, added over time
-- Team bars: units alive, value on the map, units lost and damage dealt
-- A solid top bar with score, zones held, clock and phase, replacing the game's own top bar during replays
-- Fits every resolution, UI scale and windowed mode
+### Observer (watching a live match)
+- Scouting both teams while you spectate, without counting the match as one of yours
+- Pointing to the replay once the match is over
 
 Open source (GPL-3.0): code at https://github.com/TNT331/ba-scout.
