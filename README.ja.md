@@ -1,6 +1,6 @@
 <p align="center"><a href="README.md">English</a> &nbsp;|&nbsp; <b>日本語</b></p>
 
-<p align="center"><img src="assets/banner-ja.png" alt="BA Scout: Broken Arrow 用のスカウト、リプレイ オーバーレイと 3D リプレイマップ。ハッピーホリデー！" width="100%"></p>
+<p align="center"><img src="assets/banner-holiday-ja.png" alt="BA Scout: Broken Arrow 用のスカウト、リプレイ オーバーレイと 3D リプレイマップ。ハッピーホリデー！" width="100%"></p>
 
 <p align="center">
   <a href="https://github.com/TNT331/ba-scout-releases/releases/latest"><img src="https://img.shields.io/github/v/release/TNT331/ba-scout-releases?label=latest&color=4f9cf0" alt="最新バージョン"></a>
