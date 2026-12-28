@@ -1,6 +1,6 @@
 <p align="center"><b>English</b> &nbsp;|&nbsp; <a href="README.ja.md">日本語</a></p>
 
-<p align="center"><img src="assets/banner-holiday.png" alt="BA Scout: scouting, replay overlays and a 3D replay map for Broken Arrow. Happy holidays!" width="100%"></p>
+<p align="center"><img src="assets/banner-snow.png" alt="BA Scout: scouting, replay overlays and a 3D replay map for Broken Arrow" width="100%"></p>
 
 <p align="center">
   <a href="https://github.com/TNT331/ba-scout-releases/releases/latest"><img src="https://img.shields.io/github/v/release/TNT331/ba-scout-releases?label=latest&color=4f9cf0" alt="Latest version"></a>
@@ -15,20 +15,23 @@
 
 Scouting, replay overlays and a 3D replay map for Broken Arrow.
 
-> ❄ **Happy holidays!** Until January 10 the app wears its winter look: snow in the menu, twinkling lights, a Santa hat on the logo and icicles along the top. Turn it off with the "Holiday theme" switch bottom left.
+> ❄ **Snow season:** until the end of February the app has its snow look: falling snow in the menu, frost on the panels and icicles along the top. Turn it off with the "Snow theme" switch bottom left.
 
-<p align="center"><img src="assets/lights.svg" alt="" width="100%"></p>
+<p align="center"><img src="assets/snow.svg" alt="" width="100%"></p>
 
-## 🎄 What's new in 3.33.6
+## ❄ What's new in 3.33.8
 
-- **Find players by ID:** a Name / ID switch on Find a player. A player opened by ID shows their real name.
-- **Admins mark cheaters straight from BA Scout:** "Mark as cheater" on a player's page puts them on the global list right away, with no report. "Edit note" and "Remove from the list" work the same way. Admins save their personal key once in Settings › Admin tools.
-
-<img src="assets/app-admin-mark.jpg" alt="Player page: your own marks, the global list and the Mark as cheater button" width="100%">
+Bug fixes:
+- **Faster lookups when BATRACE is slow:** a stuck request no longer holds things up for a minute. After 8 s BA Scout asks on the other channel too.
+- **Channel light:** amber "BATRACE slow" when BATRACE takes too long, instead of red "No connection".
+- **Esc and Back:** Esc on a replay goes back, and Back returns you to where you were scrolled.
+- **Replays:** click a player's name to open their profile.
+- **Maps:** water, forest and roads show properly on every map again (fixed in 3.33.7).
+- **Snow theme** replaces the Christmas look.
 
 All changes are in the [release notes](https://github.com/TNT331/ba-scout-releases/releases).
 
-<p align="center"><img src="assets/lights.svg" alt="" width="100%"></p>
+<p align="center"><img src="assets/snow.svg" alt="" width="100%"></p>
 
 ## Features
 
@@ -90,6 +93,8 @@ Open any recent game: the winner, MVP and SVP, decks, each player's score for th
 - **Global cheater list** shared by every BA Scout user. Suspected and listed players are flagged in your lobby. Report a cheater from inside the app; admins can list them directly.
 - **Your own marks:** mark a player as a cheater or suspicious with a note. BA Scout warns you when they show up again, even under a new name.
 
+<img src="assets/app-admin-mark.jpg" alt="Player page: your own marks, the global list and the Mark as cheater button" width="100%">
+
 ### My decks
 Every deck of each Steam account on this PC, with its units. Transfer copies a deck to another account (the original is never changed); Remove takes a deck off the signed-in account after a confirmation (BA Scout keeps a copy).
 
@@ -135,6 +140,6 @@ From 3.30.0 on, BA Scout shows new versions bottom left (yellow = minor, red = m
 - Scouting both teams while you spectate, without counting the match as one of yours
 - Pointing to the replay once the match is over
 
-<p align="center"><img src="assets/lights.svg" alt="" width="100%"></p>
+<p align="center"><img src="assets/snow.svg" alt="" width="100%"></p>
 
 Open source (GPL-3.0): code at https://github.com/TNT331/ba-scout.

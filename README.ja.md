@@ -1,6 +1,6 @@
 <p align="center"><a href="README.md">English</a> &nbsp;|&nbsp; <b>日本語</b></p>
 
-<p align="center"><img src="assets/banner-holiday-ja.png" alt="BA Scout: Broken Arrow 用のスカウト、リプレイ オーバーレイと 3D リプレイマップ。ハッピーホリデー！" width="100%"></p>
+<p align="center"><img src="assets/banner-snow-ja.png" alt="BA Scout: Broken Arrow 用のスカウト、リプレイ オーバーレイと 3D リプレイマップ" width="100%"></p>
 
 <p align="center">
   <a href="https://github.com/TNT331/ba-scout-releases/releases/latest"><img src="https://img.shields.io/github/v/release/TNT331/ba-scout-releases?label=latest&color=4f9cf0" alt="最新バージョン"></a>
@@ -15,20 +15,23 @@
 
 Broken Arrow 用のスカウト、リプレイ オーバーレイと 3D リプレイマップ。
 
-> ❄ **ハッピーホリデー！** 1月10日までアプリは冬の見た目：メニューに降る雪、きらめくイルミネーション、ロゴにサンタ帽、上部につらら。左下の「ホリデーテーマ」スイッチでオフにできます。
+> ❄ **雪のシーズン：** 2月末までアプリは雪の見た目：メニューに降る雪、パネルの霜、上部のつらら。左下の「雪のテーマ」スイッチでオフにできます。
 
-<p align="center"><img src="assets/lights.svg" alt="" width="100%"></p>
+<p align="center"><img src="assets/snow.svg" alt="" width="100%"></p>
 
-## 🎄 3.33.6 の新機能
+## ❄ 3.33.8 の新機能
 
-- **ID でプレイヤー検索：** 「プレイヤー検索」に名前 / ID の切り替え。ID で開いたプレイヤーにも本当の名前を表示。
-- **管理者は BA Scout から直接チーター登録：** プレイヤーページの「チーターとして登録」で、報告なしですぐにグローバルリストに載ります。「メモを編集」「リストから削除」も同様。管理者は個人キーを「設定 › 管理ツール」で一度保存します。
-
-<img src="assets/app-admin-mark.jpg" alt="プレイヤーページ：自分のマーク、グローバルリスト、チーターとして登録ボタン" width="100%">
+不具合の修正:
+- **BATRACE が遅いときの検索を高速化：** 止まったリクエストで 1 分待つことがなくなりました。8 秒応答がなければもう一方のチャンネルにも問い合わせます。
+- **接続ランプ：** BATRACE の応答が遅いときは赤の「接続なし」ではなく黄色の「BATRACE 応答遅延」。
+- **Esc と戻る：** リプレイで Esc を押すと戻り、「戻る」で前のスクロール位置に戻ります。
+- **リプレイ：** プレイヤー名をクリックでプロフィールを開く。
+- **マップ：** すべてのマップで水・森・道路が正しく表示されます（3.33.7 で修正）。
+- **雪のテーマ**がクリスマスの見た目に代わりました。
 
 すべての変更は[リリースノート](https://github.com/TNT331/ba-scout-releases/releases)にあります。
 
-<p align="center"><img src="assets/lights.svg" alt="" width="100%"></p>
+<p align="center"><img src="assets/snow.svg" alt="" width="100%"></p>
 
 ## 機能
 
@@ -90,6 +93,8 @@ Broken Arrow 用のスカウト、リプレイ オーバーレイと 3D リプ�
 - **グローバル チーターリスト**を BA Scout の全ユーザーで共有。疑い・登録済みのプレイヤーはロビーで警告。アプリから報告でき、管理者は直接登録できます。
 - **自分のマーク：** チーターまたは疑わしいとしてメモ付きでマーク。名前を変えて再び現れても警告します。
 
+<img src="assets/app-admin-mark.jpg" alt="プレイヤーページ：自分のマーク、グローバルリスト、チーターとして登録ボタン" width="100%">
+
 ### マイデッキ
 この PC の各 Steam アカウントの全デッキとユニット。「転送」で別のアカウントにコピー（元のデッキは変わりません）。「削除」は確認のあと、サインイン中のアカウントからデッキを外します（BA Scout がコピーを保存）。
 
@@ -135,6 +140,6 @@ BA Scout が読むのはゲームのログファイルと公開されている�
 - 自分がどちらのチームにもいなくても両チームをスカウトし、自分の試合として数えない
 - 試合後にリプレイへ案内
 
-<p align="center"><img src="assets/lights.svg" alt="" width="100%"></p>
+<p align="center"><img src="assets/snow.svg" alt="" width="100%"></p>
 
 オープンソース（GPL-3.0）：コードは https://github.com/TNT331/ba-scout
